@@ -123,3 +123,9 @@
 - [x] Corrigir o script de build para compilar frontend e função serverless.
 - [ ] Validar typecheck/build; bloqueado localmente porque `node_modules` não existe e reinstalação não foi executada.
 - [ ] Fazer commit/push.
+
+## Correção do handler serverless Vercel
+
+- [x] Corrigir o import de `api/[...path].ts` para resolver o módulo Express/servidor na compilação Vercel.
+- [x] Validar typecheck direcionado do handler serverless sem reinstalar dependências.
+- [ ] Fazer commit e push da correção.
