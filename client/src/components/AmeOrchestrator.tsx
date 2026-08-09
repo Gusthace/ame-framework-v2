@@ -78,14 +78,14 @@ const PIPELINE_STAGES: { stage: PipelineStage; label: string; description: strin
   { stage: "knowledge_reuse", label: "Reutilizando Conhecimento", description: "Fechando ciclo" },
 ];
 
-export function AmeOrchestrator({ formData, onComplete, onError }: Props) {
+export function AmeOrchestrator({ formData, onComplete, onError, enableHighIntelligence }: Props) {
   const [pipeline, setPipeline] = useState<Map<PipelineStage, PipelineState>>(
     new Map(PIPELINE_STAGES.map(s => [s.stage, { stage: s.stage, status: "idle" }]))
   );
   const [isRunning, setIsRunning] = useState(false);
   const [result, setResult] = useState<OrchestratorResult | null>(null);
   const [expandedError, setExpandedError] = useState<PipelineStage | null>(null);
-  const [useHighIntelligence] = useState(props.enableHighIntelligence ?? false);
+  const [useHighIntelligence] = useState(enableHighIntelligence ?? false);
 
   // Mutations
   const createObjectiveMut = trpc.ame.createObjective.useMutation();

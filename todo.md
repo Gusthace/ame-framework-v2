@@ -135,3 +135,9 @@
 - [x] Separar o build de produção do typecheck estrito do diretório `server/`.
 - [x] Garantir que o esbuild gere `dist/index.js` mesmo com erros de tipos fora do bundling.
 - [ ] Validar a saída do bundle e fazer commit/push na `main`.
+
+## Correção frontend — botão Gerar
+
+- [x] Localizar o componente/função que usa `props` sem declaração.
+- [x] Corrigir a assinatura ou desestruturação do componente.
+- [x] Validar frontend e fazer commit/push na `main` (referência `props` PASS; build local bloqueado sem `node_modules`).
