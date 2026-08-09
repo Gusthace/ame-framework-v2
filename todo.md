@@ -114,3 +114,12 @@
 - [x] Exibir no Laboratory as `checkedConstraints` e `checkedRules` da Rule Validation da Decision selecionada.
 - [x] Fazer o endpoint de Analytics aceitar e retornar explicitamente `metricResults` estruturados, sem depender apenas do registro persistido.
 - [x] Adicionar teste do caminho Compiler para uma Decision com conflito hard, confirmando bloqueio explícito.
+
+## Correção Vercel — adaptador serverless Express
+
+- [x] Materializar o código-fonte compactado na raiz de build sem reinstalar dependências.
+- [x] Criar entrada serverless Express compatível com Vercel, sem iniciar listener durante import.
+- [x] Adicionar `vercel.json` com build, rota da função e saída estática Vite.
+- [x] Corrigir o script de build para compilar frontend e função serverless.
+- [ ] Validar typecheck/build; bloqueado localmente porque `node_modules` não existe e reinstalação não foi executada.
+- [ ] Fazer commit/push.
